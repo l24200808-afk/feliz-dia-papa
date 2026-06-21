@@ -1,0 +1,1 @@
+Abre index.html con doble clic. La foto ya viene integrada, así que no se pierde. Para compartirlo con enlace, sube este index.html a GitHub Pages.
